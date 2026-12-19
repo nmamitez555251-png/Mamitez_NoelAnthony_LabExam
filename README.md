@@ -1,6 +1,6 @@
 # Login and Registration System
 
-A simple PHP and MySQL authentication project with a blue-to-purple gradient design inspired by the provided reference image.
+A simple PHP and MySQL authentication project with a blue-to-purple gradient design.
 
 ## Features
 - Login using email address or phone number
