@@ -1,5 +1,5 @@
 <?php
-// Update these settings to match your local MySQL setup.
+
 $host = 'localhost';
 $dbname = 'lab_exam_auth';
 $username = 'root';
