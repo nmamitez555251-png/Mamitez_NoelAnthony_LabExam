@@ -25,7 +25,7 @@ A simple PHP and MySQL authentication project with a blue-to-purple gradient des
 3. Open phpMyAdmin at `http://localhost/phpmyadmin`.
 4. Import `database/database.sql`.
 5. If your MySQL username or password is different, update `config.php`.
-6. Open `http://localhost/Lastname_Firstname_LabExam/` in your browser.
+6. Open `http://localhost/Mamitez_NoelAnthony_LabExam/` in your browser.
 
 ## Test the system
 1. Select **Signup now** from the login page.
@@ -34,8 +34,8 @@ A simple PHP and MySQL authentication project with a blue-to-purple gradient des
 4. Try submitting empty fields or mismatched passwords to see validation messages.
 5. Use **Log Out** to end the session.
 
-## Before submission
-- Rename the folder and repository using your actual surname and first name.
-- Add your public Figma link here once available, if required by your instructor.
-- Put your short screen recording inside the `recording/` folder.
-- Do not upload database passwords or other private credentials.
+
+## Figma Design
+View the Login and Registration System UI/UX Design:
+[Figma Design Link](https://www.figma.com/design/aASFDhKNn2JCDhIUBDon96/Mamitez_NoelAnthony_Login_Registration?node-id=0-1&t=4vVgX14dHENWfY6r-1)
+
