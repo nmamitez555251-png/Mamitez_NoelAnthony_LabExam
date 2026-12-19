@@ -38,6 +38,4 @@ A simple PHP and MySQL authentication project with a blue-to-purple gradient des
 View the Login and Registration System UI/UX Design:
 [Figma Design Link](https://www.figma.com/design/aASFDhKNn2JCDhIUBDon96/Mamitez_NoelAnthony_Login_Registration?node-id=0-1&t=4vVgX14dHENWfY6r-1)
 
-# Screen Recording
-[Watch Screen Recording on Google Drive](https://drive.google.com/file/d/1KCNTls_xDgELBnkNUxic5zKb4-Vfxe4W/view?usp=sharing)
 
